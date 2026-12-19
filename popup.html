@@ -10,6 +10,25 @@
       <img src="icons/icon48.png" width="26" height="26" alt="" />
       <h1>Amplitude Experiments</h1>
     </header>
+    <div class="page-controls" role="group" aria-label="ResortPass page preferences">
+      <label title="Hide marketing overlays on ResortPass pages">
+        <span class="switch">
+          <input type="checkbox" role="switch" id="block-popups" disabled />
+          <span class="track"></span>
+        </span>
+        Block popups
+      </label>
+      <label title="Choose I agree on the ResortPass cookie banner, including analytics and marketing when allowed">
+        <span class="switch">
+          <input type="checkbox" role="switch" id="auto-consent" disabled aria-describedby="consent-note" />
+          <span class="track"></span>
+        </span>
+        Auto-accept cookies
+      </label>
+    </div>
+    <div id="consent-note" hidden>Accepts analytics and marketing where allowed. May save to your ResortPass account.</div>
+    <div id="control-error" role="alert" hidden></div>
+    <script src="page-controls.js"></script>
     <form id="connection" hidden>
       <h2>Connect to Amplitude</h2>
       <p>

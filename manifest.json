@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "RP Amplitude Experiments",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Inspect running ResortPass experiments and manage tester variants for the current device or user.",
   "icons": {
     "16": "icons/icon16.png",
@@ -17,6 +17,12 @@
     "activeTab",
     "storage",
     "scripting"
+  ],
+  "optional_host_permissions": [
+    "https://*.resortpass.com/*",
+    "https://*.resortpass.net/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
   ],
   "host_permissions": [
     "https://experiment.amplitude.com/*",

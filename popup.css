@@ -401,3 +401,34 @@ nav {
   margin-top: 6px;
   font-size: 12px;
 }
+
+.page-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 18px 14px;
+  flex: none;
+}
+.page-controls label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 550;
+}
+.page-controls .switch {
+  width: 32px;
+  height: 19px;
+}
+.page-controls .track::before {
+  width: 13px;
+  height: 13px;
+}
+.page-controls :checked + .track::before {
+  transform: translateX(13px);
+}
+#control-error {
+  margin: 0 18px 10px;
+  color: #a12d21;
+  font-size: 12px;
+}
