@@ -2,7 +2,9 @@
 
 Chrome toolbar extension for ResortPass testers. Requires an authorized Amplitude Experiment Management API key with access to the project and tester lists. No credentials are bundled.
 
-<img src="docs/extension-menu.png" width="438" alt="Amplitude Experiments menu showing sample staging overrides, treatment switches, and a variant dropdown">
+<p align="center">
+  <img src="docs/extension-menu.png" width="438" alt="Amplitude Experiments menu showing sample staging overrides, treatment switches, and a variant dropdown">
+</p>
 
 ## Install
 
