@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Amplitude Experiments</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <img src="icons/icon48.png" width="26" height="26" alt="" />
+      <h1>Amplitude Experiments</h1>
+    </header>
+    <form id="connection" hidden>
+      <h2>Connect to Amplitude</h2>
+      <p>
+        Use your Experiment Management API key. It stays in this Chrome profile and is sent only to Amplitude.
+      </p>
+      <label for="key">Management API key</label>
+      <div class="line">
+        <input id="key" type="password" autocomplete="off" required />
+        <select id="region" aria-label="Data region">
+          <option value="us">US</option>
+          <option value="eu">EU</option>
+        </select>
+      </div>
+      <a
+        class="key-guide"
+        href="https://app.amplitude.com/experiment/resortpass/management-api"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Find your Management API key in Amplitude ↗</a>
+      <div class="line">
+        <button class="primary">Connect</button><button id="forget" type="button">Forget key</button>
+      </div>
+      <p id="connectionError" role="alert"></p>
+    </form>
+    <main hidden>
+      <section>
+        <div class="line">
+          <div id="modes" role="group" aria-label="Tester ID">
+            <button data-target-mode="device">Device ID</button
+            ><button data-target-mode="user">User ID</button>
+          </div>
+          <span id="environment" hidden></span>
+          <button id="refreshBtn" title="Refresh experiments" aria-label="Refresh experiments">
+            <svg viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0 0 5M20 4v6h-6" /></svg>
+          </button>
+        </div>
+        <div id="metaBar">
+          <code id="identity"></code>
+          <button id="copyActiveId">Copy</button>
+        </div>
+        <div id="loginHint" role="status" hidden>
+          <a id="loginLink" target="_blank" rel="noopener noreferrer">Log in to ResortPass ↗</a>
+          to use User ID, then reopen this popup.
+        </div>
+      </section>
+      <div class="line search">
+        <svg viewBox="0 0 24 24">
+          <circle cx="10" cy="10" r="6.5" />
+          <path d="m15 15 6 6" />
+        </svg>
+        <input
+          type="search"
+          id="expSearch"
+          placeholder="Search experiments by name or key"
+          aria-label="Search all experiments"
+          autocomplete="off"
+        />
+      </div>
+      <div class="tabrow">
+        <nav role="tablist" aria-label="Experiments">
+          <button role="tab" id="saved">Override <span></span></button>
+          <button role="tab" id="active">Active <span></span></button>
+          <button role="tab" id="all">All <span></span></button>
+        </nav>
+        <div id="tools" hidden><button id="edit">Edit</button></div>
+      </div>
+      <div id="errorBox" role="alert" hidden></div>
+      <button id="retry" hidden>Check again</button>
+      <div id="statusBar" role="status" hidden></div>
+
+      <div id="list" role="tabpanel"></div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

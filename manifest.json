@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "RP Amplitude Experiments",
+  "version": "1.0.1",
+  "description": "Inspect running ResortPass experiments and manage tester variants for the current device or user.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_title": "RP Amplitude Experiments",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://experiment.amplitude.com/*",
+    "https://experiment.eu.amplitude.com/*",
+    "https://api.lab.amplitude.com/*",
+    "https://api.lab.eu.amplitude.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
