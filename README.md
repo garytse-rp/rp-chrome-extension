@@ -17,11 +17,21 @@ Chrome toolbar extension for ResortPass testers. Experiment controls require an 
 
 ## Install
 
-1. Extract the ZIP to a folder you will keep, or clone this repository.
-2. Open `chrome://extensions`, enable Developer mode, choose **Load unpacked** and select the folder containing `manifest.json`.
-3. Open a ResortPass page, pin the extension and click its icon.
-4. [Find your Management API key in Amplitude](https://app.amplitude.com/experiment/resortpass/management-api).
-5. Enter the key in the extension, choose your project's US or EU region and select **Connect**. To replace or forget the key, right-click the extension icon and select **Options**.
+Extract the ZIP to a folder you will keep, or clone this repository. Open `chrome://extensions` and turn on **Developer mode**.
+
+1. Click **Load unpacked** and select the folder containing `manifest.json`.
+2. Make sure the switch on the **RP Amplitude Experiments** card is on.
+
+<p align="center">
+  <img src="docs/chrome-install.png" width="779" alt="Chrome Extensions page with 1 marking Load unpacked and 2 marking the enabled switch on the RP Amplitude Experiments card">
+</p>
+
+Open a ResortPass page, pin the extension and click its icon.
+
+### Connect to Amplitude
+
+1. [Find your Management API key in Amplitude](https://app.amplitude.com/experiment/resortpass/management-api).
+2. Enter the key in the extension, choose your project's US or EU region and select **Connect**. To replace or forget the key, right-click the extension icon and select **Options**.
 
 ## Page switches
 
