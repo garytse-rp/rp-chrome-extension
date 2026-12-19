@@ -3,8 +3,17 @@
 Chrome toolbar extension for ResortPass testers. Requires an authorized Amplitude Experiment Management API key with access to the project and tester lists. No credentials are bundled.
 
 <p align="center">
+  <img src="docs/search-and-toggle.gif" width="438" alt="Searching for dynamic and switching the sample SRP Dynamic Grid experiment from control to treatment">
+</p>
+
+<details>
+<summary>View the full menu screenshot</summary>
+
+<p align="center">
   <img src="docs/extension-menu.png" width="438" alt="Amplitude Experiments menu showing sample staging overrides, treatment switches, and a variant dropdown">
 </p>
+
+</details>
 
 ## Install
 
